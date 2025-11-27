@@ -1,0 +1,31 @@
+# SQL Database files
+*.mdf
+*.ldf
+*.ndf
+
+# Backup files
+*.bak
+*.tmp
+
+# SQL Server files
+*.sdf
+*.mdf
+*.ldf
+
+# Log files
+*.log
+
+# Personal/Assignment PDFs
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
